@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yomaa Foods</title>
+</head>
+<body>
+
+    <h1>Yomaa Foods</h1>
+    <p>Redirecting you to our Instagram page...</p>
+
+    <a id="continue" href="https://www.instagram.com/yomaafoods">
+        Continue to Instagram
+    </a>
+
+    <script>
+        // Change this URL whenever required
+        const DESTINATION = "https://www.instagram.com/yomaafoods";
+
+        document.getElementById("continue").href = DESTINATION;
+
+        window.location.replace(DESTINATION);
+    </script>
+
+</body>
+</html>
